@@ -1,0 +1,235 @@
+
+/* Main container */
+.add-workout {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+/* Page heading */
+.add-workout h2 {
+    font-size: 27px;
+    font-weight: 750;
+    color: #172554;
+    margin: 0 0 25px;
+}
+
+.add-workout h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 20px;
+}
+
+.add-workout h4 {
+    font-size: 14px;
+    color: #475569;
+    margin: 0;
+    min-width: 55px;
+}
+
+/* Form */
+.add-workout form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Labels */
+.add-workout label {
+    display: block;
+    font-size: 13px;
+    font-weight: 650;
+    color: #475569;
+    margin-bottom: 6px;
+}
+
+/* Input and select fields */
+.add-workout input,
+.add-workout select {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #dbe3ef;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.add-workout input:focus,
+.add-workout select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.add-workout input::placeholder {
+    color: #94a3b8;
+}
+
+/* Exercise card */
+.add-workout .exercise-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px;
+    margin-top: 12px;
+    transition: border 0.2s ease;
+}
+
+.add-workout .exercise-card:hover {
+    border-color: #c7d2fe;
+}
+
+/* Exercise heading */
+.add-workout .exercise-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.add-workout .exercise-card h3::before {
+    content: "";
+    width: 5px;
+    height: 22px;
+    background: #6366f1;
+    border-radius: 5px;
+}
+
+/* Set row */
+.add-workout .set-row {
+    display: grid;
+    grid-template-columns: 65px 1fr 1fr auto;
+    align-items: end;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 14px;
+}
+
+.add-workout .set-row h4 {
+    align-self: center;
+    color: #6366f1;
+    font-weight: 700;
+}
+
+/* Buttons */
+.add-workout button {
+    border: none;
+    border-radius: 9px;
+    padding: 11px 17px;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Add Set button */
+.add-workout .set-row + button,
+.add-workout .exercise-card > button {
+    background: #eef2ff;
+    color: #4f46e5;
+    margin-top: 14px;
+}
+
+.add-workout .set-row + button:hover,
+.add-workout .exercise-card > button:hover {
+    background: #e0e7ff;
+}
+
+/* Remove buttons */
+.add-workout .set-row button {
+    background: #fff1f2;
+    color: #e11d48;
+    padding: 10px 12px;
+}
+
+.add-workout .exercise-card > button:last-child {
+    margin-left: 8px;
+}
+
+/* Main Add Exercise button */
+.add-workout form > button[type="button"] {
+    background: #eef2ff;
+    color: #4338ca;
+    border: 1px dashed #a5b4fc;
+    padding: 14px;
+    margin-top: 8px;
+}
+
+.add-workout form > button[type="button"]:hover {
+    background: #e0e7ff;
+}
+
+/* Divider */
+.add-workout hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 14px 0;
+}
+
+/* Save button */
+.add-workout button[type="submit"] {
+    background: linear-gradient(135deg, #4f46e5, #2563eb);
+    color: #ffffff;
+    font-size: 15px;
+    padding: 14px 25px;
+    box-shadow: 0 5px 12px rgba(79, 70, 229, 0.18);
+}
+
+.add-workout button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(79, 70, 229, 0.25);
+}
+
+/* Cancel button */
+.add-workout button[type="submit"] + button {
+    background: #f1f5f9;
+    color: #475569;
+    margin-left: 8px;
+}
+
+.add-workout button[type="submit"] + button:hover {
+    background: #e2e8f0;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+    .add-workout {
+        padding: 15px;
+    }
+
+    .add-workout h2 {
+        font-size: 23px;
+    }
+
+    .add-workout .exercise-card {
+        padding: 15px;
+    }
+
+    .add-workout .set-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .add-workout .set-row h4 {
+        grid-column: 1 / -1;
+    }
+
+    .add-workout .set-row button {
+        grid-column: 1 / -1;
+    }
+
+    .add-workout button {
+        max-width: 100%;
+    }
+}
